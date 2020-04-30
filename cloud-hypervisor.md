@@ -13,8 +13,8 @@
 
 ## Docker integration
 
-[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-18-04-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-18-04-master/)
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/)
 
-- [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-18-04-master/buildTimeTrend)
+- [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeTrend)
 
-![](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-18-04-master/buildTimeGraph/png)
+![](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeGraph/png)
