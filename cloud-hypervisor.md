@@ -11,7 +11,6 @@
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeTrend)
 
-![](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeGraph/png)
 
 ## Docker integration
 
