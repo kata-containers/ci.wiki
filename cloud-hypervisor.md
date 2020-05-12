@@ -24,4 +24,6 @@
 - K8s E2E testing, advanced nethotplug tests)
 - K8s + crio
 - Podman
-- Vfio test 
+- Vfio test
+- ShimV2
+- Rust Agent
