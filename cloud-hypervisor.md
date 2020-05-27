@@ -34,7 +34,6 @@
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
 ## Missing testing:
-- Advanced net hotplug tests
 - K8s + crio (WIP @likebreath)
 - Podman (WIP @GabyCT)
 - Vfio test (WIP @cmaf)
