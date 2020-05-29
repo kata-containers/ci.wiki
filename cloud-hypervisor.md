@@ -33,9 +33,12 @@
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
+#### Fedora
+
+## Podman [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master//)
+
 ## Missing testing:
 - K8s + crio (WIP @likebreath)
-- Podman (WIP @GabyCT)
 - Vfio test (WIP @cmaf)
 - ShimV2
 - Rust Agent
