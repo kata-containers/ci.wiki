@@ -35,7 +35,7 @@
 
 #### Fedora
 
-## Podman [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master//)
+## Podman [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora--31/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master//)
 
 ## Missing testing:
 - K8s + crio (WIP @likebreath)
