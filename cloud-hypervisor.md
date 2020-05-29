@@ -38,6 +38,8 @@
 
 ## Podman [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/)
 
+- [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/buildTimeTrend)
+
 ## Missing testing:
 - K8s + crio (WIP @likebreath)
 - Vfio test (WIP @cmaf)
