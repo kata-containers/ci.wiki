@@ -34,7 +34,7 @@
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
 #### Fedora
-[![Build Status](jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/badge/icon?subject=podman)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/)
+[![Build Status](jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/badge/icon?subject=Podman)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/)
 
 ## Podman [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/)
 
