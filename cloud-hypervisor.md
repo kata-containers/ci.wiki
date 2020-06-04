@@ -1,50 +1,5 @@
 ## Summary 
 
-### How to trigger jobs 
-- `/test-clh` : Run all clh jobs, except full end-to-end k8s 
-
-  - `/test-clh-minimal`: Run quick set of test
-    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-minimal/
-    - http://jenkins.katacontainers.io/job/kata-containers-agent-ubuntu-PR-cloud-hypeprvisor-minimal/
-    - http://jenkins.katacontainers.io/job/kata-containers-proxy-ubuntu-PR-cloud-hypeprvisor-minimal/
-    - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-minimal/
-    - http://jenkins.katacontainers.io/job/kata-containers-shim-ubuntu-PR-cloud-hypeprvisor-minimal/
-  - `/test-clh-docker`: Run docker
-    - TODO
-  - `/test-clh-k8s`: Run all K8s jobs
-    - `/test-clh-k8s-crio`: Run K8s test for crio (test cases written by kata team)
-      - TODO
-    - `/test-clh-k8s-containerd` : Run K8s test for containerd (test cases written by kata team)
-      - TODO
-    - `/test-clh-k8s-e2e` Run small subset of full k8s end-to-end
-      - `/test-clh-k8s-e2e-crio`: Run only for crio
-        - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-minimal/
-      - `/test-clh-k8s-e2e-containerd`: Run only for contaienrd 
-        - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-minimal/
-  - `/test-clh-podman`: Run podman CI
-    - TODO
-  - `/test-clh-metrics`: Run metrics CI
-    - TODO
-
-
-    
-### Full K8s end-to-end
-Because it takes a lot of time it does not use the `/test` prefix
-- `/e2e-clh` : Run full end-to-end
-  - `/e2e-clh-crio` : Run full end-to-end for crio + k8s
-    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-full/
-  - `/e2e-clh-containerd` : Run full end-to-end for crio + k8s
-    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-full/
-
-### Adding a job 
-1. http://jenkins.katacontainers.io/view/all/newJob
-1. Enter an item name: `kata-containers-<repo>-<distro>-PR-cloud-hypeprvisor-<use-case>`
-1. Optional: You can use `Copy from` and base your in another, then just tweak.
-1. Setup trigger comment `configure` -> `Build Triggers` -> `Advanced...` -> `Trigger phrase`
-1. If PR change the name how is reported to GitHub `configure` -> `Build Triggers` -> `Trigger setup...` -> `Commit Status Context`
-1. Setup env in `config` -> `Build` . Make sure to setup export `CI_JOB="CLOUD-HYPERVISOR-<JOB_TYPE>"`
-1. Replicate job for all repos :(.
-
 ### Distros
 #### Ubuntu
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/badge/icon?subject=Minimal)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/)
@@ -86,8 +41,53 @@ Because it takes a lot of time it does not use the `/test` prefix
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-master/buildTimeTrend)
 
+## How to trigger jobs 
+- `/test-clh` : Run all clh jobs, except full end-to-end k8s 
+
+  - `/test-clh-minimal`: Run quick set of test
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-minimal/
+    - http://jenkins.katacontainers.io/job/kata-containers-agent-ubuntu-PR-cloud-hypeprvisor-minimal/
+    - http://jenkins.katacontainers.io/job/kata-containers-proxy-ubuntu-PR-cloud-hypeprvisor-minimal/
+    - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-minimal/
+    - http://jenkins.katacontainers.io/job/kata-containers-shim-ubuntu-PR-cloud-hypeprvisor-minimal/
+  - `/test-clh-docker`: Run docker
+    - TODO
+  - `/test-clh-k8s`: Run all K8s jobs
+    - `/test-clh-k8s-crio`: Run K8s test for crio (test cases written by kata team)
+      - TODO
+    - `/test-clh-k8s-containerd` : Run K8s test for containerd (test cases written by kata team)
+      - TODO
+    - `/test-clh-k8s-e2e` Run small subset of full k8s end-to-end
+      - `/test-clh-k8s-e2e-crio`: Run only for crio
+        - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-minimal/
+      - `/test-clh-k8s-e2e-containerd`: Run only for contaienrd 
+        - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-minimal/
+  - `/test-clh-podman`: Run podman CI
+    - TODO
+  - `/test-clh-metrics`: Run metrics CI
+    - TODO
+
+
+    
+### Full K8s end-to-end
+Because it takes a lot of time it does not use the `/test` prefix
+- `/e2e-clh` : Run full end-to-end
+  - `/e2e-clh-crio` : Run full end-to-end for crio + k8s
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-full/
+  - `/e2e-clh-containerd` : Run full end-to-end for crio + k8s
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-full/
+
 ## Missing testing:
 - K8s + crio (WIP @likebreath)
 - Vfio test (WIP @cmaf)
 - ShimV2
 - Rust Agent
+
+### Adding a job 
+1. http://jenkins.katacontainers.io/view/all/newJob
+1. Enter an item name: `kata-containers-<repo>-<distro>-PR-cloud-hypeprvisor-<use-case>`
+1. Optional: You can use `Copy from` and base your in another, then just tweak.
+1. Setup trigger comment `configure` -> `Build Triggers` -> `Advanced...` -> `Trigger phrase`
+1. If PR change the name how is reported to GitHub `configure` -> `Build Triggers` -> `Trigger setup...` -> `Commit Status Context`
+1. Setup env in `config` -> `Build` . Make sure to setup export `CI_JOB="CLOUD-HYPERVISOR-<JOB_TYPE>"`
+1. Replicate job for all repos :(.
