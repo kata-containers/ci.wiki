@@ -30,7 +30,7 @@ Because it takes a lot of time it does not use the `/test` prefix
 1. Optional: You can use `Copy from` and base your in another, then just tweak.
 1. Setup trigger comment `configure` -> `Build Triggers` -> `Advanced...` -> `Trigger phrase`
 1. If PR change the name how is reported to GitHub `configure` -> `Build Triggers` -> `Trigger setup...` -> `Commit Status Context`
-1. Setup env in `config` -> `Build` . Make sure to setup export CI_JOB="CLOUD-HYPERVISOR-<JOB_TYPE>"
+1. Setup env in `config` -> `Build` . Make sure to setup export `CI_JOB="CLOUD-HYPERVISOR-<JOB_TYPE>"`
 
 ### Distros
 #### Ubuntu
