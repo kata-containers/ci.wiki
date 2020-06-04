@@ -67,7 +67,8 @@
       - `/test-clh-k8s-e2e-containerd`: Run only for contaienrd 
         - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-minimal/
   - `/test-clh-podman`: Run podman CI
-    - TODO
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-podman-clh-fedora-31-PR/
+    - http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-PR/
   - `/test-clh-metrics`: Run metrics CI
     - TODO
 
