@@ -10,6 +10,10 @@
 
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/badge/icon?subject=k8s-e2e-containerd)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/)
 
+#### Fedora
+
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-master/badge/icon?subject=podman)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-master/)
+
 ## Minimal (K8s,containerd, cli-test) [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/)
 
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/)
