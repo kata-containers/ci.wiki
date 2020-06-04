@@ -55,7 +55,8 @@
     - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-minimal/
     - http://jenkins.katacontainers.io/job/kata-containers-shim-ubuntu-PR-cloud-hypeprvisor-minimal/
   - `/test-clh-docker`: Run docker
-    - TODO
+    - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-1804-PR-cloud-hypeprvisor-docker/
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-1804-PR-cloud-hypeprvisor-docker/
   - `/test-clh-k8s`: Run all K8s jobs
     - `/test-clh-k8s-crio`: Run K8s test for crio (test cases written by kata team)
       - TODO
