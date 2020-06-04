@@ -16,13 +16,21 @@
   - a
 - `/test-clh-containerd` : Run K8s test for containerd
   - a
+### K8s end-to-end
+Because it takes a lot of time it does not use the `/test` prefix
 - `/e2e-clh` : Run full end-to-end `.*(\n|^|\s)/(re)?e2e(\n|$|\s)+.*`
-  - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-full/
-    - `.*(\n|^|\s)/(re)?e2e(-crio(-clh)?)?(\n|$|\s)+.*`
+  - `/e2e-clh-crio` : Run full end-to-end for crio + k8s  `.*(\n|^|\s)/(re)?e2e(-clh(-crio)?)?(\n|$|\s)+.*`
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-full/
+  - `/e2e-clh-containerd` : Run full end-to-end for crio + k8s  `.*(\n|^|\s)/(re)?e2e(-clh(-containerd)?)?(\n|$|\s)+.*`
+    - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-full/
 
-1. Add job
-1. Setup trigger comment configure -> Build Triggers -> Advanced... -> Trigger phrase
-1. If PR change the name how is reported to github configure -> Build Triggers -> Trigger setup... -> `Commit Status Context`
+### Adding a job 
+1. http://jenkins.katacontainers.io/view/all/newJob
+1. Enter an item name: `kata-containers-<repo>-<distro>-PR-cloud-hypeprvisor-<use-case>`
+1. Optional: You can use `Copy from` and base your in another, then just tweak.
+1. Setup trigger comment `configure` -> `Build Triggers` -> `Advanced...` -> `Trigger phrase`
+1. If PR change the name how is reported to GitHub `configure` -> `Build Triggers` -> `Trigger setup...` -> `Commit Status Context`
+1. Setup env in `config` -> `Build` . Make sure to setup export CI_JOB="CLOUD-HYPERVISOR-<JOB_TYPE>"
 
 ### Distros
 #### Ubuntu
