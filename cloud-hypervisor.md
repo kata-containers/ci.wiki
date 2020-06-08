@@ -16,17 +16,17 @@
 
 ## Minimal (K8s,containerd, cli-test) [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/)
 
-[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/)
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeTrend)
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-minimal-ubuntu-master/buildTimeTrend)
 
 ## Docker integration [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/)
 
-[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/)
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeTrend)
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeTrend)
 
-## Kubernetes `end-to-end` containerd [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/)
+## Kubernetes `end-to-end` containerd [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/buildTimeTrend)
 
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/)
 
@@ -34,7 +34,7 @@
 
 ## Kubernetes `end-to-end` crio [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/badge/icon)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/)
 
-[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/)
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
