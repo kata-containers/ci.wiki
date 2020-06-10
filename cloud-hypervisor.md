@@ -72,7 +72,8 @@
     - http://jenkins.katacontainers.io/job/kata-containers-tests-podman-clh-fedora-31-PR/
     - http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-PR/
   - `/test-clh-metrics`: Run metrics CI
-    - TODO
+    - http://jenkins.katacontainers.io/job/kata-metrics-runtime-ubuntu-clh-18-04-PR/
+    - http://jenkins.katacontainers.io/job/kata-metrics-tests-ubuntu-clh-18-04-PR/
 
 
     
