@@ -38,7 +38,11 @@
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
-## Metrics
+## Metrics [![Build Status](jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master//badge/icon?subject=Metrics)](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master/)
+
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master/)
+
+- [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master//buildTimeTrend)
 
 ## Podman [![Build Status](jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-master/badge/icon?subject=Podman)](http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-master/)
 
