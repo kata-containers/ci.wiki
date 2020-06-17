@@ -86,8 +86,10 @@ Because it takes a lot of time it does not use the `/test` prefix
 - `/e2e-clh` : Run full end-to-end
   - `/e2e-clh-crio` : Run full end-to-end for crio + k8s
     - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-full/
-  - `/e2e-clh-containerd` : Run full end-to-end for crio + k8s
+    - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-full/
+  - `/e2e-clh-containerd` : Run full end-to-end for containerd + k8s
     - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-full/
+    - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-full/
 
 ## Missing testing:
 - K8s + crio (WIP @likebreath)
