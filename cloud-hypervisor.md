@@ -114,4 +114,4 @@ curl -OL https://raw.githubusercontent.com/kata-containers/tests/master/.ci/ci_e
 export CI_JOB="MY_JOB"
 bash -x ci_entry_point.sh "${GIT_URL}"
 ```
-1. Replicate job for all repos :(.
+7. Replicate job for all repos :(.
