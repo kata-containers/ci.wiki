@@ -78,8 +78,6 @@
   - `/test-clh-metrics`: Run metrics CI
     - http://jenkins.katacontainers.io/job/kata-metrics-runtime-ubuntu-clh-18-04-PR/
     - http://jenkins.katacontainers.io/job/kata-metrics-tests-ubuntu-clh-18-04-PR/
-
-
     
 ### Full K8s end-to-end
 Because it takes a lot of time it does not use the `/test` prefix
