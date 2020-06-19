@@ -104,4 +104,14 @@ Because it takes a lot of time it does not use the `/test` prefix
 1. Setup trigger comment `configure` -> `Build Triggers` -> `Advanced...` -> `Trigger phrase`
 1. If PR change the name how is reported to GitHub `configure` -> `Build Triggers` -> `Trigger setup...` -> `Commit Status Context`
 1. Setup env in `config` -> `Build` . Make sure to setup export `CI_JOB="CLOUD-HYPERVISOR-<JOB_TYPE>"`
+```
+#!/bin/bash
+
+set -e
+set -x
+
+curl -OL https://raw.githubusercontent.com/kata-containers/tests/master/.ci/ci_entry_point.sh
+export CI_JOB="MY_JOB"
+bash -x ci_entry_point.sh "${GIT_URL}"
+```
 1. Replicate job for all repos :(.
