@@ -84,8 +84,10 @@
     - `/test-clh-k8s-e2e` Run small subset of full k8s end-to-end
       - `/test-clh-k8s-e2e-crio`: Run only for crio
         - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-minimal/
+        - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-minimal
       - `/test-clh-k8s-e2e-containerd`: Run only for contaienrd 
         - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-minimal/
+        - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-containerd-minimal/
   - `/test-clh-podman`: Run podman CI
     - http://jenkins.katacontainers.io/job/kata-containers-tests-podman-clh-fedora-31-PR/
     - http://jenkins.katacontainers.io/job/kata-containers-runtime-podman-clh-fedora-31-PR/
