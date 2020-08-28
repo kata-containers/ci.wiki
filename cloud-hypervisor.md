@@ -13,7 +13,7 @@
 
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/badge/icon?subject=k8s-e2e-containerd)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-containerd/)
 
-[![Build Status](http://jenkins.katacontainers.io/buildStatus/icon?job=kata-containers-runtime-metrics-ubuntu-clh-master&&subject=metrics)](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master/)
+[![Build Status](http://jenkins.katacontainers.io/job/metrics/job/clh-master/badge/icon?subject=metrics)](http://jenkins.katacontainers.io/job/metrics/job/clh-master/)
 
 
 
@@ -50,9 +50,10 @@
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/buildTimeTrend)
 
-## Metrics [![Build Status](http://jenkins.katacontainers.io/buildStatus/icon?job=kata-containers-runtime-metrics-ubuntu-clh-master&&subject=metrics)](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master/)
+## Metrics [![Build Status](http://jenkins.katacontainers.io/job/metrics/job/clh-master/badge/icon?subject=metrics)](http://jenkins.katacontainers.io/job/metrics/job/clh-master/)
 
-![metrics](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master/buildTimeGraph/png)
+
+![metrics](http://jenkins.katacontainers.io/job/metrics/job/clh-master//buildTimeGraph/png)
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-metrics-ubuntu-clh-master//buildTimeTrend)
 
