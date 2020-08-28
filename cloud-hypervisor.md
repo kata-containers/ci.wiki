@@ -78,8 +78,8 @@
     - `/test-clh-k8s-crio`: Run K8s test for crio (test cases written by kata team)
       - TODO
     - `/test-clh-k8s-containerd` : Run K8s test for containerd (test cases written by kata team)
-      - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-1804-PR-cloud-hypeprvisor-k8s-containerd/
-      - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-1804-PR-cloud-hypeprvisor-k8s-containerd/
+      - http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/
+      - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/
     - `/test-clh-k8s-e2e` Run small subset of full k8s end-to-end
       - `/test-clh-k8s-e2e-crio`: Run only for crio
         - http://jenkins.katacontainers.io/job/kata-containers-tests-ubuntu-PR-cloud-hypeprvisor-k8s-e2e-crio-minimal/
