@@ -6,7 +6,7 @@
 
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/badge/icon?subject=docker)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/)
 
-[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/badge/icon?subject=k8s-containerd)](http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/)
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-k8s-containerd-ubuntu-master//badge/icon?subject=k8s-containerd)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-k8s-containerd-ubuntu-master/)
 
 
 [![Build Status](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/badge/icon?subject=k8s-e2e-crio)](http://jenkins.katacontainers.io/job/kata-containers-tests-cloud-hypervisor-k8s-e2e-crio/)
@@ -34,7 +34,7 @@
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-docker-ubuntu-master/buildTimeTrend)
 
 ## Kubernetes/Containerd
-[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/buildTimeTrend)
+[![Build Status](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-k8s-containerd-ubuntu-master/buildTimeGraph/png)](http://jenkins.katacontainers.io/job/kata-containers-runtime-clh-k8s-containerd-ubuntu-master/buildTimeTrend)
 
 - [Build time and success stats](http://jenkins.katacontainers.io/job/kata-containers-runtime-ubuntu-PR-cloud-hypeprvisor-k8s-containerd/buildTimeTrend)
 
